@@ -342,11 +342,9 @@ Your user icon or company logo shows up this with a link to your home page.
 |[Kimentanm](https://github.com/Kimentanm)||
 |[nakiostudio](https://github.com/nakiostudio)|[UHF](https://apps.apple.com/app/uhf-love-your-iptv/id6443751726)||
 |[CodingByJerez](https://github.com/CodingByJerez)||
-|[andrefmsilva](https://github.com/andrefmsilva)||
 |[romaingyh](https://github.com/romaingyh)|[Zen IPTV](https://apps.apple.com/fr/app/zen-iptv/id6458223193)||
 |[archrainey ](https://github.com/archrainey)||
 |[nihalahmed](https://github.com/nihalahmed)||
-|[johnil](https://github.com/johnil)||
 |[MeloDreek](https://github.com/MeloDreek)||
 |[nsplay1990](https://github.com/nsplay1990)||
 |[AppleChillVibez](https://github.com/AppleChillVibez)||
@@ -355,7 +353,6 @@ Your user icon or company logo shows up this with a link to your home page.
 |[ewanl2001](https://github.com/ewanl2001)||
 |[JulienDev](https://github.com/JulienDev)||
 |[Sheinices](https://github.com/Sheinices)||
-|[Etheirystech](https://github.com/Etheirystech)||
 |[loicleser](https://github.com/loicleser)||
 
 
