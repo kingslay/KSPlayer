@@ -96,7 +96,6 @@ This table does not list all licensed apps. If you would like to have your app l
 |[APTV](https://apps.apple.com/app/aptv/id1630403500)||
 |[homeTV IPTV Player](https://apps.apple.com/app/hometv-iptv-player/id1636701357)||
 |[Interlace Player](https://apps.apple.com/app/id6789244498)||
-|[IPTV +](https://apps.apple.com/app/iptv-my-smart-iptv-player/id1525121231)||
 |[LillyPlayer Video Player](https://apps.apple.com/app/lillyplayer-video-player/id1446967273)||
 |[Mert Stream TV](https://apps.apple.com/us/app/mert-stream-tv/id6813154865?l)||
 |[MyKroko](https://apps.apple.com/cn/app/mykroko/id6758295863)||
@@ -288,11 +287,9 @@ Your user icon or company logo shows up this with a link to your home page.
 |[Kimentanm](https://github.com/Kimentanm)||
 |[nakiostudio](https://github.com/nakiostudio)|[UHF](https://apps.apple.com/app/uhf-love-your-iptv/id6443751726)||
 |[CodingByJerez](https://github.com/CodingByJerez)||
-|[andrefmsilva](https://github.com/andrefmsilva)||
 |[romaingyh](https://github.com/romaingyh)|[Zen IPTV](https://apps.apple.com/fr/app/zen-iptv/id6458223193)||
 |[archrainey ](https://github.com/archrainey)||
 |[nihalahmed](https://github.com/nihalahmed)||
-|[johnil](https://github.com/johnil)||
 |[MeloDreek](https://github.com/MeloDreek)||
 |[nsplay1990](https://github.com/nsplay1990)||
 |[AppleChillVibez](https://github.com/AppleChillVibez)||
@@ -301,9 +298,7 @@ Your user icon or company logo shows up this with a link to your home page.
 |[ewanl2001](https://github.com/ewanl2001)||
 |[JulienDev](https://github.com/JulienDev)||
 |[Sheinices](https://github.com/Sheinices)||
-|[Etheirystech](https://github.com/Etheirystech)||
 |[loicleser](https://github.com/loicleser)||
-
 
 Thanks to [nightfall708](https://github.com/nightfall708) for sponsoring a mac mini
 
