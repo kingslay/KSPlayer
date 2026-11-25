@@ -5,8 +5,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/kingslay/FFmpegKit.git",
       "state" : {
-        "revision" : "85b77c589de0360c111de16752db86b60496d70b",
-        "version" : "6.1.3"
+        "revision" : "b80cde8f476bbc374310e9a34e2cf17104705030",
+        "version" : "6.1.5"
       }
     }
   ],
