@@ -28,21 +28,23 @@ Differences between GPL version and LGPL version.
 
 ### One-time Paid Features
 
-- Video upscaling
-- ProgressBar Preview
-- AVPlayer supports MKV
-- Height Channel Layout
-- Native Dolby Atmos (E-AC-3)
-- Precache data to Hard Drive
-- Video output to another screen
-- Video switching with zero delay
-- Audio Passthrough Output by Wi-Fi
-- Live streaming supports rewind viewing
-- Offline AI real-time subtitle generation
-- Native Dolby Vision dynamic metadata (P5、P7、P8、P10)
-- Simultaneous playback of separate audio and video URLs
-- Blu-ray disc (ISO, BDMV, DVD) playback on all Apple platforms
-- Play videos in a small window in the App (resumable, supports iOS and tvOS)
+|  Feature | Function Point | 
+| -------- | -------------- |
+|AVPlayer supports MKV | 1. Can enable Dolby Atmos(eac3) on tvOS and iOS. <br>2. Support Dolby  Vision P5 P8 Dynamic Metadata.  Can Enable Dolby Vision on tvOS. <br>3. Capable of playing container formats, audio formats, and subtitle formats not supported by AVPlayer. <br>4. Support AirPlay、Immersive environments、AVPlayerViewController <br>5. Video formats only support HEVC, H.264, AV1, and VP9. Unsupported formats can seamlessly switch to KSMEPlayer. |
+|Native Dolby Vision | 1. Support Dolby Vision P5 P8 P10 Dynamic Metadata. <br>2. Dolby Vision P5 accurately render colors. <br>3. Can Enable Dolby Vision on tvOS.  |
+|Native Dolby Atmos | 1. Can enable Dolby Atmos(eac3) on tvOS and iOS. <br>2. Supports on-demand and live streaming. |
+|Precache video |1. Cache can control how many bytes of the watched clips are saved in the hard disk cache. In this way, if the user rolls back, there is no need to load. Live streaming rollback playback is realized. <br>2. Precache can load more content to the hard disk in advance to avoid network instability fluctuations. And the hard disk cache size can be controlled, and the hard disk cache can be updated in real time according to the playback progress. Preloading is suitable for on-demand scenarios. <br>3. This function does not support m3u8 and dash <br>4. Supports nesting of other custom io protocols such as smb, nfs, iso. Smb can also be preloaded. <br>5. This function defaults to clearing the hard disk cache when exiting playback, and also supports persisting the hard disk cache for easy playback next time.|
+|Blu-ray disc(ISO、DVD) playback | 1. Supports all Apple platforms <br>2. The transmission protocol of the Blu-ray original disk supports file, http, and https. And supports nested smb and nfs protocols <br>3. Supports nested hard disk preloading function <br>4. Supports display of audio and subtitle languages <br>5. Only unencrypted ISO、BDMV、 DVD structures |
+|Live streaming recording and seek | 1. Support m3u8、dash. <br>2. Supports live stream playback and seeking <br>3. Can limit the maximum recording duration; if the duration is exceeded, the oldest recordings will be deleted. <br>4. This solution will result in a delay of approximately 3 seconds in the live stream. | $1000|
+|Dual-layer Dolby P7 | 1. Supports Supports dual video tracks and single video track. <br>2. Support Dynamic Metadata|
+|ProgressBar Preview | 1. Supports full-screen and small-window previews.<br>2. Requires use in conjunction with Precache video.<br>3. Supports KSMEPlayer and ProAVPlayer cores.|
+|Video upscaling | 1. Real-time image quality enhancement and anti-aliasing. <br>2. Real-time resolution upscaling, default is 2x <br>3. Works on videos below 4K <br>4. Works on all Apple platforms, supporting iOS, macOS, tvOS, and visionOS <br> 5. 50fps video cannot be upscaled on tvOS|
+|Custom Picture in Picture | 1. Support turning the normal playback page into a small window for playback in the App. <br>2. The small window supports restoring to the normal playback window. <br>3. Support iOS、tvOS <br>4. On tvOS, you can switch between small window and full screen video content |
+|Height Channel Layout | 1. Supports 5.1.2, 7.1.4, and 9.1.6 speaker layouts for Dolby TrueHD Atmos and DTS:X. |
+|AI subtitle | 1. Real-time Convert voice to text, which is better on iOS18. |
+|Preload next video | Video switching with zero delay|
+|Video output to another screen | 1. Supports Type-C and Screen mirroring <br>2. Video output remains active even when the iOS screen is locked <br>3. Supports all video formats <br>|
+|Custom Protocol | 1. Remote directory and file browsing and playback <br>2. Support the following protocols <br>NFS、SMB、FTP、UPnP、WebDav、Xtream、Emby|
 
 To experience the paid features, you can download the app from the App Store. [App Store Link](https://apps.apple.com/app/tracyplayer/id6450770064) [Test Flight Link](https://testflight.apple.com/join/eNmYbmZN)
 
