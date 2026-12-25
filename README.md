@@ -98,6 +98,7 @@ This table does not list all licensed apps. If you would like to have your app l
 |[APTV](https://apps.apple.com/app/aptv/id1630403500)||
 |[homeTV IPTV Player](https://apps.apple.com/app/hometv-iptv-player/id1636701357)||
 |[Interlace Player](https://apps.apple.com/app/id6789244498)||
+|[KSPlayer-Tracy](https://apps.apple.com/app/tracyplayer/id6450770064)||
 |[LillyPlayer Video Player](https://apps.apple.com/app/lillyplayer-video-player/id1446967273)||
 |[Mert Stream TV](https://apps.apple.com/us/app/mert-stream-tv/id6813154865?l)||
 |[MyKroko](https://apps.apple.com/cn/app/mykroko/id6758295863)||
@@ -107,6 +108,7 @@ This table does not list all licensed apps. If you would like to have your app l
 |[Snappier IPTV](https://apps.apple.com/app/snappier-iptv/id1579702567)||
 |[StreamX](https://apps.apple.com/us/app/streamx-iptv-player-m3u/id6755919340)||
 |[SWIPTV - IPTV Smart Player](https://apps.apple.com/app/swiptv-iptv-smart-player/id1658538188)||
+|[Tivano: IPTV Player](https://apps.apple.com/app/id6790172491)||
 |[UHF - Love your IPTV](https://apps.apple.com/app/uhf-love-your-iptv/id6443751726)||
 |[Zen IPTV](https://apps.apple.com/fr/app/zen-iptv/id6458223193)||
 
