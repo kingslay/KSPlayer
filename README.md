@@ -289,7 +289,6 @@ Your user icon or company logo shows up this with a link to your home page.
 |[UnknownCoder807](https://github.com/UnknownCoder807)|[Snappier](https://apps.apple.com/app/snappier-iptv/id1579702567)||
 |[skrew](https://github.com/skrew)||
 |[Kimentanm](https://github.com/Kimentanm)||
-|[nakiostudio](https://github.com/nakiostudio)|[UHF](https://apps.apple.com/app/uhf-love-your-iptv/id6443751726)||
 |[CodingByJerez](https://github.com/CodingByJerez)||
 |[romaingyh](https://github.com/romaingyh)|[Zen IPTV](https://apps.apple.com/fr/app/zen-iptv/id6458223193)||
 |[archrainey ](https://github.com/archrainey)||
